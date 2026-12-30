@@ -65,7 +65,7 @@ A 3MTT capstone exploring text preprocessing, feature extraction, model training
 <td width="50%" valign="top">
 
 ### VaultKeep NG
-**Backup and security tooling | Active project**
+**Backup tooling | Multi-component build**
 
 A backup-management project combining a Go endpoint agent, a web client, a server, Supabase, Restic, and S3-compatible storage setup.
 
